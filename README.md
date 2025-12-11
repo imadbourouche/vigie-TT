@@ -1,4 +1,5 @@
 # Orders Revenue Analyzer
+A minimal script to compute revenue stats from orders JSONL and detect suspicious orders.
 
 ## Usage
 
