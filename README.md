@@ -8,7 +8,19 @@
 
 ### Running the Analyzer
 Use the `solution.py` script to analyze an orders file.
+```bash
+~ python solution.py -h
+usage: solution.py [-h] [-from= FROM_DATE] file
 
+Compute revenue stats from orders JSONL.
+
+positional arguments:
+  file              Path to orders.json
+
+options:
+  -h, --help        show this help message and exit
+  -from= FROM_DATE  Filter orders from this date (YYYY-MM-DD)
+```
 ```bash
 # Basic usage
 python solution.py orders.json
@@ -26,7 +38,6 @@ python -m unittest test_orders.py
 python test_orders.py
 ```
 
----
 
 ## Mindset Questions
 
